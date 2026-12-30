@@ -1,0 +1,7 @@
+name = "mara-menulis"
+main = "src/index.js"
+compatibility_date = "2026-12-25"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
