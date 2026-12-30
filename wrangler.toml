@@ -1,8 +1,11 @@
 name = "marawrites"
 main = "src/index.js"
-compatibility_date = "2026-12-25"
+compatibility_date = "2026-12-30"
 
 [assets]
 directory = "./"
 binding = "ASSETS"
 
+[[kv_mara-writes]]
+binding = "IALA"
+id = "99b95c9b85254a4484e796127a23fdf6"
